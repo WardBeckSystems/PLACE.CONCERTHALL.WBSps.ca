@@ -1,0 +1,8 @@
+{
+  "views": [
+    {"view": "concerthall", "minModules": 3, "models": ["M456", "M456B", "M477"]}
+  ],
+  "api": [
+    {"path": "/api/concerthall", "keys": ["venue", "pick", "positions", "master"]}
+  ]
+}
