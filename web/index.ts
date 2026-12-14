@@ -18,10 +18,10 @@
  * Why a separate file: each place is its own module repo. Used by: src/app.ts (ConcertHallView).
  */
 
-import { PlaceView } from '../../src/modules/venue/view';
-import type { Place, V3, Draw } from '../../src/modules/venue/set';
-import type { Format } from '../../src/modules/venue/client';
-import { box } from '../../src/modules/venue/props';
+import { PlaceView } from '../../../../src/modules/venue/view';
+import type { Place, V3, Draw } from '../../../../src/modules/venue/set';
+import type { Format } from '../../../../src/modules/venue/client';
+import { box } from '../../../../src/modules/venue/props';
 
 /** The half width, depth and height of the hall, metres. */
 const W = 12, D = 32, H = 15;
