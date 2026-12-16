@@ -10,8 +10,8 @@ walls, the front speakers either side of the stage and the surrounds on the side
 | How tall it stands | How loud: flat = OFF … +10 dB. The lit core up the column is its meter. |
 
 Positions 1-12 are the orchestra (strings at the lip, winds behind, brass and timpani at the back), 13-16 the
-audience. The rack is ten modules: the CONCERT HALL eight wide (M456), the POSITION picked (M456B) and the MASTER
-(M477). `web/index.ts` is the place; the rack, faces, camera and hand are the XTM's venue kit (`src/modules/venue`).
+audience. The bucket is ten modules: the CONCERT HALL eight wide (M456), the POSITION picked (M456B) and the MASTER
+(M477). `web/index.ts` is the place; the bucket, faces, camera and hand are the XTM's venue kit (`src/modules/venue`).
 The Audio Tap mixes ([PLACE.STAGE.WBSps.ca](https://github.com/WardBeckSystems/PLACE.STAGE.WBSps.ca) `rust/venues`,
 `/api/concerthall`, a long warm hall reverb) to `wbs-concerthall-mix`, with its own AES67 transmitter.
 
