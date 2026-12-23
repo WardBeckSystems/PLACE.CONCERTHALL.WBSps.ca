@@ -45,7 +45,7 @@ const SPEAKERS: Record<Format, [string, number, number, number, number][]> = {
 
 /** The CONCERT HALL place. Why: the venue kit draws and pans from it. */
 export const CONCERT_HALL: Place = {
-  key: 'concerthall', name: 'CONCERT HALL', camY: 13, z0: 18, hmax: 3.6, r: 0.55, format0: '5.1',
+  key: 'concerthall', name: 'CONCERT HALL', cameraHeight: 13, cameraDepth: 18, hmax: 3.6, radius: 0.55, format0: '5.1',
   fit: [[-HALF_WIDTH, 0, 0], [HALF_WIDTH, 0, 0], [-HALF_WIDTH, HEIGHT * 0.7, DEPTH], [HALF_WIDTH, HEIGHT * 0.7, DEPTH]],
   home: (positionIndex) => { for (const [panDepth, acrossList] of ROWS) { if (positionIndex < acrossList.length) return [acrossList[positionIndex], panDepth]; positionIndex -= acrossList.length; } return [0, 0.5]; },
   clamp: (panAcross, panDepth) => [Math.max(-1, Math.min(1, panAcross)), Math.max(0, Math.min(1, panDepth))],
@@ -53,10 +53,10 @@ export const CONCERT_HALL: Place = {
   fromWorld: (worldAcross, worldDepth) => [worldAcross / (HALF_WIDTH * 0.85), (worldDepth - BACK_DEPTH) / (FRONT_DEPTH - BACK_DEPTH)],
   speakers: (format) => SPEAKERS[format],
   // The orchestra at its desks, the timpani at the back, the audience in its seats. A position can be anything (its WHAT).
-  props0: (positionNumber) => (positionNumber === 12 ? 'TIMPANI' : positionNumber <= 11 ? 'STAND' : 'CHAIR'),
+  initialProperties: (positionNumber) => (positionNumber === 12 ? 'TIMPANI' : positionNumber <= 11 ? 'STAND' : 'CHAIR'),
   ground: (_worldAcross, worldDepth) => (worldDepth >= LIP ? STAGE_HEIGHT : 0),
   drawFloor: (draw: Draw) => {
-    const { poly: polygon, c: colours, eye } = draw;
+    const { polygon: polygon, colours: colours, eye } = draw;
     // The walls around the camera: the organ and its pipes behind the stage, and the sides with their balconies.
     if (eye[2] < DEPTH) {
       polygon([[-HALF_WIDTH, 0, DEPTH], [HALF_WIDTH, 0, DEPTH], [HALF_WIDTH, HEIGHT, DEPTH], [-HALF_WIDTH, HEIGHT, DEPTH]], colours.drop);
