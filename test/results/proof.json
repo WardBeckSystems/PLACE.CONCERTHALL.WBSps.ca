@@ -84,16 +84,16 @@
  },
  "sets": {
   "a2b0e650021b": [
-   "Placements.WBSps.ca/Places/PLACE.CONCERTHALL.WBSps.ca/.github/workflows/links.yml",
-   "Placements.WBSps.ca/Places/PLACE.CONCERTHALL.WBSps.ca/LICENSE",
-   "Placements.WBSps.ca/Places/PLACE.CONCERTHALL.WBSps.ca/NOTICE",
-   "Placements.WBSps.ca/Places/PLACE.CONCERTHALL.WBSps.ca/README.md",
-   "Placements.WBSps.ca/Places/PLACE.CONCERTHALL.WBSps.ca/TEST.md",
-   "Placements.WBSps.ca/Places/PLACE.CONCERTHALL.WBSps.ca/module-interface.json",
-   "Placements.WBSps.ca/Places/PLACE.CONCERTHALL.WBSps.ca/test/golden/concerthall.json",
-   "Placements.WBSps.ca/Places/PLACE.CONCERTHALL.WBSps.ca/test/module-test.json",
-   "Placements.WBSps.ca/Places/PLACE.CONCERTHALL.WBSps.ca/test/run.mjs",
-   "Placements.WBSps.ca/Places/PLACE.CONCERTHALL.WBSps.ca/web/index.ts"
+   "SUB MODULE - Placements.WBSps.ca/Places/SUB MODULE - PLACE.CONCERTHALL.WBSps.ca/.github/workflows/links.yml",
+   "SUB MODULE - Placements.WBSps.ca/Places/SUB MODULE - PLACE.CONCERTHALL.WBSps.ca/LICENSE",
+   "SUB MODULE - Placements.WBSps.ca/Places/SUB MODULE - PLACE.CONCERTHALL.WBSps.ca/NOTICE",
+   "SUB MODULE - Placements.WBSps.ca/Places/SUB MODULE - PLACE.CONCERTHALL.WBSps.ca/README.md",
+   "SUB MODULE - Placements.WBSps.ca/Places/SUB MODULE - PLACE.CONCERTHALL.WBSps.ca/TEST.md",
+   "SUB MODULE - Placements.WBSps.ca/Places/SUB MODULE - PLACE.CONCERTHALL.WBSps.ca/module-interface.json",
+   "SUB MODULE - Placements.WBSps.ca/Places/SUB MODULE - PLACE.CONCERTHALL.WBSps.ca/test/golden/concerthall.json",
+   "SUB MODULE - Placements.WBSps.ca/Places/SUB MODULE - PLACE.CONCERTHALL.WBSps.ca/test/module-test.json",
+   "SUB MODULE - Placements.WBSps.ca/Places/SUB MODULE - PLACE.CONCERTHALL.WBSps.ca/test/run.mjs",
+   "SUB MODULE - Placements.WBSps.ca/Places/SUB MODULE - PLACE.CONCERTHALL.WBSps.ca/web/index.ts"
   ]
  }
 }

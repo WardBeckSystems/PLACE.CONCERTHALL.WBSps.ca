@@ -10,7 +10,7 @@
  *   how tall it stands        How loud (flat = OFF … +10 decibels). The lit core in it is its meter.
  *
  * Positions 1-12 start as the orchestra (strings at the lip, winds behind, brass and timpani at the back), 13-16 as the
- * audience. The TAP mixes (PLACE.STAGE.WBSps.ca/rust/venues, /api/concerthall, a long warm hall reverb) to
+ * audience. The TAP mixes (SUB MODULE - PLACE.STAGE.WBSps.ca/rust/venues, /api/concerthall, a long warm hall reverb) to
  * wbs-concerthall-mix. The rack, the faces and the hand are the venue kit (src/modules/venue). This file is the place.
  *
  * Why: the user asked for it (user, 2026-12-08: "a concert hall so orchestra on stage then audience").
