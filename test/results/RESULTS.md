@@ -1,4 +1,4 @@
-# Test results: Placements.WBSps.ca/Places/PLACE.CONCERTHALL.WBSps.ca
+# Test results: SUB MODULE - Placements.WBSps.ca/Places/SUB MODULE - PLACE.CONCERTHALL.WBSps.ca
 
 Written by a real run of the tests (tools/proofs.mjs, format 1). Do not edit. A result counts only while its fingerprint matches the files; a skipped check is not a pass.
 
@@ -6,10 +6,10 @@ Written by a real run of the tests (tools/proofs.mjs, format 1). Do not edit. A 
 
 | Check | Result | Date (UTC) | Fingerprint | XTM commit | Note |
 |---|---|---|---|---|---|
-| api | SKIPPED | 2026-12-26T18:22:57Z | 81214dce9aa1 | e5939b927b | --no-api |
-| checks | SKIPPED | 2026-12-26T18:22:57Z | 81214dce9aa1 | e5939b927b | none listed |
-| golden | PASS | 2026-12-26T18:22:57Z | 81214dce9aa1 | e5939b927b | 1 view(s) as stored |
-| links | PASS | 2026-12-26T18:22:57Z | 81214dce9aa1 | e5939b927b | 2 pages, 7 links, external skipped |
-| rust | SKIPPED | 2026-12-26T18:22:57Z | 81214dce9aa1 | e5939b927b | --no-rust |
+| api | SKIPPED | 2026-12-31T19:44:04Z | 8ddfb65e1d19 | d7595f9c86 | --no-api |
+| checks | SKIPPED | 2026-12-31T23:46:05Z | 8ddfb65e1d19 | 882f8b4890 | none listed |
+| golden | PASS | 2026-12-31T23:46:05Z | 8ddfb65e1d19 | 882f8b4890 | 1 view(s) as stored |
+| links | PASS | 2026-12-31T23:46:05Z | 8ddfb65e1d19 | 882f8b4890 | 3 pages (built-in check: relative paths; no anchors, no outside hosts) |
+| rust | SKIPPED | 2026-12-31T19:44:04Z | 8ddfb65e1d19 | d7595f9c86 | --no-rust |
 
 Tool versions of the last run: {"node":"24.11","chrome":"159","vite":"8.3.8"}
